@@ -20,3 +20,4 @@ The first element of both lists is compared. If sorting in ascending order, the 
 
 ![](https://s3-us-west-2.amazonaws.com/tutorials-image/merging+of+two+lists.png)
 
+### Ref : https://www.interviewbit.com/tutorial/merge-sort-algorithm/
